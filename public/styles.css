@@ -1,0 +1,440 @@
+@font-face {
+    font-family: fontRegular;
+    src: url("/fonts/brandon-grotesque-regular.ttf");
+}
+@font-face {
+    font-family: brandonFree;
+    src: url("/fonts/Brandon Free.otf");
+}
+body {
+    font-family: fontRegular;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 62px;
+    z-index: 5;
+    background-color: #fff;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+}
+
+.name {
+    text-decoration: none;
+    font-size: 20px;
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    color: #000;
+    letter-spacing: 0.5px;
+}
+
+#bars {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 24px;
+    color: #000;
+}
+
+#bars:hover {
+    color: #adeadb;
+}
+
+.menu-slide {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 20;
+    top: 0;
+    right: 0;
+    background-color: #fff;
+    transition: 0.5s;
+    padding-top: 60px;
+    overflow-x: hidden;
+  }
+  .menu-slide a {
+    padding: 8px 8px 8px 32px;  
+    text-decoration: none;
+    font-size: 23px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+  }
+  .menu-slide a:hover {
+    color: #f1f1f1;
+  }
+    
+  .menu-slide .menu-x {
+    padding: 0px 0px 0px 20px;
+    margin-top: 0px;
+    position: absolute;
+    top: 0;
+    right: 16px;
+    font-size: 50px;
+    margin-left: 50px;
+  }
+  
+  #menu-overlay {
+    width: 0;
+    opacity: 0.3;
+    background: #000; 
+    height:     100%; 
+    z-index:    15;
+    top:        60px; 
+    left:       0; 
+    position:   fixed; 
+  } 
+.home {
+    height: 100vh;
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+.home-case {
+    width: 450px;
+    height: 360px;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.home-box {
+    display:inline-block;
+    background-color: #fff;
+    border: 1.4px solid #89dcd9;
+    width: 450px;
+    height: 200px;
+    margin: 0;
+    color: #89dcd9;
+    font-family: fontRegular;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+.home-button {
+    text-decoration: none;
+    display:inline-block;
+    font-family: brandonFree;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 3px;
+    border: 1px solid #000;
+    background-color: #000;
+    color: #fff;
+    padding: 12px;
+    margin: 12px;
+    margin-top: 70px;
+}
+.typewriter h1, .typewriter-1 h1, .typewriter-2 h1, .typewriter-3 h1 {
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+    white-space: nowrap; /* Keeps the content on a single line */
+    margin: 0 auto; /* Gives that scrolling effect as the typing happens */
+    animation: 
+      typing 3.5s steps(40, end),
+      blink-caret .75s step-end infinite;
+    animation-fill-mode: both;
+  }
+  /* The typing effect */
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }
+  /* The typewriter cursor effect */
+  @keyframes blink-caret {
+    from, to { border-color: transparent }
+    50% { border-color: orange }
+  }
+  .typewriter h1 {
+      margin-top: 55px;
+  }
+  .typewriter-1 h1 {
+      animation-delay: 1s;
+  }
+  .typewriter-2 h1 {
+      animation-delay: 3s;
+  }
+  .typewriter-3 h1 {
+      animation-delay: 5s;
+  }
+  a {
+	text-decoration: none;
+}
+.footer {
+    color: #333333;
+    background-color: #fff;
+}
+.grey-links {
+    background-color: #fafafa;
+    height: 180px;
+    padding-top: 55px;
+    padding-left: 8%;
+}
+.pages {
+    text-transform: uppercase;
+    /*color: #66beb2;*/
+    /*color: #89dcd9;*/
+    color: #36cdd6;
+    font-family: brandonBold;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    line-height: 18px;
+}
+.grey-link {
+    color: #333333;
+    font-family: brandonLight;
+    font-weight: 400px;
+    font-size: 17px;
+    line-height: 36.5px;
+}
+.grey-link:hover {
+    /*color: #adeadb;*/
+    color: #89dcd9;
+}
+.contact-container {
+	width: 60%;
+    margin: auto;
+    color: #36cdd6;
+}
+.contact-title {
+	margin-top: 180px;
+	margin-bottom: 18px;
+	font-family: brandonFree;
+	text-transform: uppercase;
+	font-size: 25px;
+	letter-spacing: 4.5px;
+	color: #89dcd9;
+}
+.contact-form {
+	font-family: fontRegular;
+	font-size: 17px;
+}
+.contact-label {
+	text-align: left;
+	width: 100%;
+	margin-bottom: 0px;
+	margin-top: 18px;
+}
+input[type=text], select {
+    width: 93%;
+    font-size: 17px;
+    font-family: fontLight;
+    background-color: #f5f5f5;
+    padding: 22px 14px;
+    margin: 10px 0px;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+}
+input[type=submit] {
+    width: 100%;
+    font-size: 17px;
+    font-family: fontLight;
+    padding: 22px 14px;
+    margin: 10px 0px;
+    margin-bottom: 110px;
+    background-color: #5fd2d9;
+    color: white;
+    border: none;
+    border-radius: 0px;
+    -webkit-border-radius:0px;
+    cursor: pointer;
+}
+input[type=submit]:hover {
+    background-color: #f7f7f7;
+    color: #444444;
+}
+input:focus, textarea:focus {
+    outline: none;
+}
+#contact-thankyou {
+	display: none;
+	width: 70%;
+	padding-bottom: 190px;
+	padding-top: 8px;
+	padding-bottom: 100px;
+    color: #89dcd9;
+	font-family: fontLight;
+	font-size: 27px;
+	letter-spacing: 0.4px;
+	line-height: 1.6;
+}
+#note {
+    height: 250px;
+    line-height: 1.0
+}
+#note {
+    width: 93%;
+    font-size: 17px;
+    font-family: fontLight;
+    background-color: #f5f5f5;
+    padding: 22px 14px;
+    margin: 10px 0px;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+}
+.recent {
+    text-align: center;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.recent-categories {
+    margin-top: 11px;
+}
+
+.recent-title {
+    margin-top: 130px;
+    font-family: brandonBold;
+    text-transform: uppercase;
+    font-size: 25px;
+    letter-spacing: 4.5px;
+    color: #444444;
+} 
+
+.category {
+    display: inline-block;
+    padding: 10px;
+    font-size: 13px;
+    color: #8c8c8c;
+    font-family: brandonLight;
+    text-transform: uppercase;
+}
+.category:hover {
+    color: #272727;
+}
+.work-obj {
+    display: inline-block;
+    position: relative;
+    margin: 5px;
+    margin-top: 28px;
+
+    width: 418px;
+    height: 280px;  
+    overflow: hidden; 
+}
+.work-img {
+    object-fit: cover;
+    width: 418px;
+    height: 280px;
+    transition: all 0.5s ease;
+}
+.work-overlay {
+    display: block;
+    width: 418px;
+    height: 280px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(0,0,0,0.21);
+    z-index: 3;
+}
+.work-title {
+    text-align: left;
+    width: 418px;
+    height: 280px;
+    position: absolute;
+    padding-left: 30px;
+    line-height: 22.6;
+    bottom: 0;
+    left: 0;
+    z-index: 4;
+    color: #fff;
+    font-size: 21px;
+    letter-spacing: 1px;
+    font-family: brandonLight;
+    text-transform: uppercase;
+}
+.project-banner {
+	width: 100%;
+	margin-top: 61px;
+	font-family: brandonLight;
+	color: #444444;
+	text-transform: uppercase;
+	background-size: cover;
+}
+.project-banner-white {
+	border: 0.1px solid #fff;
+	border-left: none;
+	border-right: none;
+	width: 100%;
+	padding-bottom: 5%;
+	background-color: rgb(255,255,255,0.6);
+}
+.project-title {
+	width: 50%;
+	position: relative;
+	left: 10%;
+	margin-top: 11%;
+}
+.project-name, .project-category {
+	letter-spacing: 2px;
+}
+.project-name {
+	font-size: 25px;
+}
+.project-category {
+	font-size: 16px;
+	top: 186px;
+}
+.project-block {
+	margin-left: 10%;
+	width: 65%;
+/*	border: 1px solid #000;*/
+	font-family: brandonLight;
+	color: #656565;
+}
+.project-des {
+	margin-top: 34px;
+	font-size: 17px;
+	line-height: 28.8px;
+}
+.project-web {
+    margin-top: 90px;
+}
+#project-arrow {
+	float: left;
+	font-size: 24px;
+	padding-top: 1px;
+}
+.project-web-name {
+	padding-left: 20px;
+	font-family: brandonBold;
+	font-size: 17px;
+	color: #000;
+}
+.project-deliv-title, .project-tools-title {
+	font-family: brandonBold;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+.project-deliv-title {
+	margin-top: 35px;
+}
+.project-deliverables, .project-tools {
+	display: block;
+	margin-top: 5.4px;
+	font-size: 17px;
+}
+.project-tools-title {
+	margin-top: 57px;
+}
+.project-page {
+    margin-left: 10%;
+	font-size: 15px;
+	font-family: brandonLight;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	margin-bottom: 80px;
+	margin-top: 115px;
+}
+.project-page-center {
+	width: 80%;
+	margin: auto;
+	text-align: center;
+}

@@ -1,0 +1,43 @@
+{ 
+     "1" :
+    {
+      "id": "1",
+      "title": "Post Malone",
+      "category": "Web Design",
+      "description": "A sample artist website to promote the release of Post Malone's album Beerbongs & Bentleys.",
+      "sitename": "Artist Website",
+      "url": "https://greve-chocolatine-34680.herokuapp.com",
+      "deliverables": ["Artist Website", "Promotional Page"],
+      "tools": ["JavaScript", "HTML & CSS"],
+      "coverphoto": "/photos/cover/cover_posty.png",
+      "bannerphoto": "/photos/post/banner_post_2.png"
+    },
+    "2" :
+    {
+      "id": "2",
+      "title": "Caption B",
+      "category": "Web Design",
+      "description": "Create an online store for the new fashion collection of film director, Be El Be, who is best known for directing music videos for Young Thug, such as 'Best Friend', 'Power', and 'With That'.",
+      "sitename": "Caption B Online Shop",
+      "url": "https://www.captionb.com",
+      "deliverables": ["Online Store"],
+      "tools": ["Node.js", "HTML & CSS", "Stripe Payments"],
+      "coverphoto": "/photos/cover/cover_captionb_3.png",
+      "bannerphoto": "/photos/captionb/banner_captionb.png"
+    },
+    "3" :
+    {
+      "id": "3",
+      "title": "Snap Lenses",
+      "category": "Virtual Reality",
+      "description": "Created Snap experiences that launched with upwards of 2 million views for recording artists, such as Halsey, Logic, and Olivia Brien.",
+      "sitename": "UMG Snapchat Lenses",
+      "url": "https://lensstudio.snapchat.com/creator/0NNDsaupCcLtQPB9WRJPww",
+      "deliverables": ["Snapchat Lens"],
+      "tools": ["Blender", "JavaScript", "Snap Lens Studio", "Photoshop"],
+      "coverphoto": "/photos/cover/cover_snap_2.png",
+      "bannerphoto": "/photos/snap/banner_snap_4.png"
+    }
+}
+  
+  
